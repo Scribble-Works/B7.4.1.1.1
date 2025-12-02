@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Collection Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen">
+            <h1>Data Collection Challenge</h1>
+            <p>Test your knowledge of quantitative and qualitative data collection methods!</p>
+            <button id="start-btn">Start Game</button>
+        </div>
+
+        <!-- Game Screen -->
+        <div id="game-screen" class="hidden">
+            <div id="question-container">
+                <div id="question-counter">Question <span id="current-q">1</span>/10</div>
+                <div id="question"></div>
+                <div id="answers"></div>
+            </div>
+            <div id="score">Score: <span id="score-value">0</span></div>
+            <button id="next-btn" class="hidden">Next Question</button>
+        </div>
+        
+        <!-- Game Over Screen -->
+        <div id="game-over-screen" class="hidden">
+            <h2>Game Over!</h2>
+            <div class="results">
+                <p>Your final score: <span id="final-score">0</span>/10</p>
+                <p>Correct answers: <span id="correct-count">0</span></p>
+                <p>Percentage: <span id="percentage">0</span>%</p>
+            </div>
+            
+            <h3>Qualitative Feedback</h3>
+            <p>How might we improve this data collection method?</p>
+            <textarea id="feedback" placeholder="Share your thoughts..."></textarea>
+            <div class="game-over-buttons">
+                <button id="play-again-btn">Play Again</button>
+                <button id="submit-feedback">Submit Feedback</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio elements -->
+    <audio id="correct-sound" src="assets/brass-fanfare-with-timpani-and-winchimes-reverberated-146260.mp3"></audio>
+    <audio id="wrong-sound" src="assets/cartoon-fail-trumpet-demo-306248 (4).mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
